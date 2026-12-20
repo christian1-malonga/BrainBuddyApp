@@ -48,7 +48,7 @@ cannot invent a bus time or a building that does not exist.
 ## Grounded assistant
 
 ```mermaid
-flowchart LR
+flowchart TB
     Q[Student question] --> F[Fact retrieval from the database<br/>next buses, matching buildings, courses]
     F --> K{Gemini key<br/>configured?}
     K -- yes --> G[Gemini phrases the answer<br/>from the retrieved facts only]
