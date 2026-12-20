@@ -78,7 +78,7 @@ flowchart TB
         LE[learning<br/>courses, lessons, progress]
         AS[assistant<br/>retrieval and phrasing]
     end
-    UI -->|/api, proxied by Vite in development| AC & CA & LE & AS
+    UI -->|REST /api| BE
     AS --> CA & LE
     AC & CA & LE --> DB[(Database)]
     AS -.optional.-> GM[Google Gemini API]
