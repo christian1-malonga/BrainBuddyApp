@@ -49,8 +49,7 @@ cannot invent a bus time or a building that does not exist.
 
 ```mermaid
 flowchart LR
-    Q[Student question] --> I[Intent detection<br/>transport, places, learning]
-    I --> F[Fact retrieval<br/>Django ORM queries]
+    Q[Student question] --> F[Fact retrieval from the database<br/>next buses, matching buildings, courses]
     F --> K{Gemini key<br/>configured?}
     K -- yes --> G[Gemini phrases the answer<br/>from the retrieved facts only]
     K -- no --> T[Template answer]
