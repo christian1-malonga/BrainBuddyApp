@@ -1,0 +1,408 @@
+[
+ {
+  "name": "Campus - Lefkoşa 1",
+  "kind": "Campus-City",
+  "color": "#FF6B35",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "Industrial Area Stop",
+   "Religious Sites Area Stop",
+   "Street Kitchen Stop",
+   "Honda Stop",
+   "Çangar Stop",
+   "Reis Supermarket Opposite",
+   "Kaymaklı Old Cemetery Stop",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "06:45",
+    "07:15",
+    "08:15",
+    "09:15",
+    "10:15",
+    "11:15",
+    "12:15",
+    "13:15",
+    "14:15",
+    "15:15",
+    "16:15",
+    "17:15",
+    "18:15",
+    "19:15",
+    "20:15",
+    "21:15",
+    "22:15"
+   ],
+   "Saturday": [
+    "07:15",
+    "08:15",
+    "10:15"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-nicosia1.jpg"
+ },
+ {
+  "name": "Campus - Lefkoşa 2",
+  "kind": "Campus-City",
+  "color": "#4DABF7",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "City Royal Hotel Terminal Stop",
+   "Girne Gate (Mücahitler Park Front)",
+   "Kumsal Park Stop",
+   "Merit Stop",
+   "Ministry of Health Stop",
+   "Tepe Home Stop",
+   "Dr. Burhan Nalbantoğlu State Hospital Stop",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "06:45",
+    "07:15",
+    "08:15",
+    "09:15",
+    "10:15",
+    "11:15",
+    "12:15",
+    "13:15",
+    "14:15",
+    "15:15",
+    "16:15",
+    "17:15",
+    "18:15",
+    "19:15",
+    "20:15",
+    "21:15",
+    "22:15"
+   ],
+   "Saturday": [
+    "07:15",
+    "08:15",
+    "10:15"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-nicosia2.jpg"
+ },
+ {
+  "name": "Campus - Gönyeli 1",
+  "kind": "Campus-Suburban",
+  "color": "#51CF66",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "İR-MAR Market Opposite Stop",
+   "Talihsiz Furniture Stop",
+   "Ersoy Teacher Apt. Stop",
+   "Military Stop",
+   "Big Kiler Stop",
+   "Deniz Stationery Stop",
+   "Small Kiler Stop",
+   "Fair Stop",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "06:45",
+    "07:15",
+    "08:15",
+    "09:15",
+    "10:15",
+    "11:15",
+    "12:15",
+    "13:15",
+    "14:15",
+    "15:15",
+    "16:15",
+    "17:15",
+    "18:15",
+    "19:15",
+    "20:15",
+    "21:15",
+    "22:15"
+   ],
+   "Saturday": [
+    "07:15",
+    "08:15",
+    "10:15"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-gonyeli1.jpg"
+ },
+ {
+  "name": "Campus - Gönyeli 2",
+  "kind": "Campus-Suburban",
+  "color": "#69DB7C",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "Gönyeli Municipality Stop",
+   "Yenikent Stop",
+   "Gönyeli Circle Stop",
+   "Gönyeli Cemetery Stop",
+   "Gönyeli Police Station Stop",
+   "Gönyeli Health Center Stop",
+   "Gönyeli Circle Stop",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "06:45",
+    "07:15",
+    "08:15",
+    "09:15",
+    "10:15",
+    "11:15",
+    "12:15",
+    "13:15",
+    "14:15",
+    "15:15",
+    "16:15",
+    "17:15",
+    "18:15",
+    "19:15",
+    "20:15",
+    "21:15",
+    "22:15"
+   ],
+   "Saturday": [
+    "07:15",
+    "08:15",
+    "10:15"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-gonyeli2.jpg"
+ },
+ {
+  "name": "Campus - Hamitköy",
+  "kind": "Campus-Suburban",
+  "color": "#845EF7",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "Hamitköy Center",
+   "Hamitköy Market Area",
+   "Hamitköy Residential Zone",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "07:15",
+    "08:15",
+    "09:15",
+    "10:15",
+    "11:15",
+    "12:15",
+    "13:15",
+    "14:15",
+    "15:15",
+    "16:15",
+    "17:15",
+    "18:15",
+    "19:15",
+    "20:15",
+    "21:15",
+    "22:15"
+   ],
+   "Saturday": [
+    "08:15",
+    "17:15"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-hamitkoy.jpg"
+ },
+ {
+  "name": "Campus - Kızılbaş",
+  "kind": "Campus-Suburban",
+  "color": "#F03E3E",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "Devpa Stop",
+   "Domuzcular Cape Stop",
+   "Ebu Bekir Mosque Stop",
+   "Campaign Market Stop",
+   "Municipality Market Stop",
+   "Atatürk Teachers Academy Stop",
+   "Dumlupınar Municipality Stop",
+   "Okmar Stop",
+   "Hamitköy Primary School Stop",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "07:15",
+    "08:15",
+    "09:15",
+    "10:15",
+    "11:15",
+    "12:15",
+    "13:15",
+    "14:15",
+    "15:15",
+    "16:15",
+    "17:15",
+    "18:15",
+    "19:15"
+   ],
+   "Saturday": [
+    "08:15",
+    "17:15"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-kizilbas.jpg"
+ },
+ {
+  "name": "Campus - Gönyeli/Metehan",
+  "kind": "Campus-Border",
+  "color": "#9775FA",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "Gönyeli Center",
+   "Metehan Border Gate",
+   "Metehan Center",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "07:15",
+    "08:15",
+    "09:15",
+    "10:15",
+    "11:15",
+    "12:15",
+    "13:15",
+    "14:15",
+    "15:15",
+    "16:15",
+    "17:15",
+    "18:15",
+    "19:15",
+    "20:15",
+    "21:15",
+    "22:15"
+   ],
+   "Saturday": [
+    "08:15",
+    "17:15"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-gonyeli-metehan.jpg"
+ },
+ {
+  "name": "Campus - Ortaköy/Yenikent",
+  "kind": "Campus-Suburban",
+  "color": "#748FFC",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "Ortaköy Center",
+   "Yenikent Center",
+   "Yenikent Residential Area",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "07:15",
+    "08:15",
+    "09:15",
+    "10:15",
+    "11:15",
+    "12:15",
+    "13:15",
+    "14:15",
+    "15:15",
+    "16:15",
+    "17:15",
+    "18:15",
+    "19:15",
+    "20:15",
+    "21:15",
+    "22:15"
+   ],
+   "Saturday": [
+    "08:15",
+    "17:15"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-ortakoy-yenikent.jpg"
+ },
+ {
+  "name": "Campus - Girne",
+  "kind": "Intercity",
+  "color": "#15AABF",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "Kyrenia Center",
+   "Kyrenia Harbor",
+   "Kyrenia Castle Area",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "07:00",
+    "08:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "Saturday": [
+    "08:00",
+    "17:00"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-kyrenia.jpg"
+ },
+ {
+  "name": "Campus - Famagusta",
+  "kind": "Intercity",
+  "color": "#FD7E14",
+  "stops": [
+   "YDÜ Campus Main Stop",
+   "Near East Bank Stop",
+   "Famagusta Center",
+   "Famagusta Port",
+   "Famagusta Old Town",
+   "YDÜ Law Faculty Stop",
+   "YDÜ Campus Main Stop"
+  ],
+  "schedule": {
+   "Monday-Friday": [
+    "07:00",
+    "08:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "Saturday": [
+    "08:00",
+    "17:00"
+   ],
+   "Sunday": []
+  },
+  "map_url": "https://bus.neu.edu.tr/static/images/maps/campus-famagusta.jpg"
+ }
+]

@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/db.sqlite3
+backend/staticfiles/
+.env
+# Node
+node_modules/
+frontend/dist/
+# Editors
+.idea/
+.vscode/
+.claude/

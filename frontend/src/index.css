@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dbe6ff;
+  --color-brand-500: #4f6bff;
+  --color-brand-600: #3b4fe6;
+  --color-brand-700: #2f3eb8;
+  --color-ink: #141a33;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+body { @apply bg-slate-50 text-ink antialiased; }
+@utility card { @apply rounded-2xl border border-slate-200 bg-white shadow-sm; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:opacity-50; }
+@utility btn-primary { @apply btn bg-brand-600 text-white hover:bg-brand-700; }
+@utility btn-ghost { @apply btn text-slate-600 hover:bg-slate-100; }
+@utility input { @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100; }
+@utility label { @apply mb-1.5 block text-sm font-medium text-slate-700; }
+.prose-lesson h1 { @apply mb-3 text-2xl font-bold; }
+.prose-lesson p, .prose-lesson ul, .prose-lesson ol { @apply mb-3 leading-relaxed text-slate-700; }
+.prose-lesson ul { @apply list-disc pl-6; }
+.prose-lesson ol { @apply list-decimal pl-6; }
+.prose-lesson pre { @apply mb-3 overflow-x-auto rounded-xl bg-slate-900 p-4 text-sm text-slate-100; }
+.prose-lesson code { @apply font-mono text-[0.9em]; }

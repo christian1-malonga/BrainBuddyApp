@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "ai-foundations",
+  "title": "AI Foundations",
+  "category": "Artificial Intelligence",
+  "level": "beginner",
+  "summary": "What artificial intelligence really is, how machines learn from data, and where AI shows up in everyday life.",
+  "lessons": [
+   {
+    "title": "What is AI?",
+    "minutes": 8,
+    "content": "# What is AI?\n\nArtificial intelligence is the field of building systems that perform tasks we usually associate with human thinking: recognising images, understanding language, making decisions.\n\n**Three ideas to remember**\n\n- *Narrow AI* solves one task (translating text, spotting spam). Every AI you use today is narrow.\n- *Machine learning* is the main way modern AI is built: instead of writing rules by hand, we show the computer examples and let it find the rules.\n- *Data quality matters more than clever code*: a model learns whatever patterns — and biases — its data contains.\n\n**Try it:** list three apps on your phone that use AI and guess what data each one learned from."
+   },
+   {
+    "title": "How machines learn",
+    "minutes": 12,
+    "content": "# How machines learn\n\nA machine-learning model is a function with adjustable numbers (parameters). Training means adjusting those numbers so the model's predictions match known answers.\n\n1. **Supervised learning** — every example has a label (photo → \"cat\"). Used for classification and prediction.\n2. **Unsupervised learning** — no labels; the model groups similar examples (customer segments).\n3. **Reinforcement learning** — an agent learns by trial and error from rewards (game playing, robotics).\n\nWe always keep part of the data aside as a **test set**, to check that the model works on examples it has never seen. A model that is excellent on training data but poor on test data is **overfitting**: it memorised instead of learning."
+   },
+   {
+    "title": "Neural networks in plain words",
+    "minutes": 10,
+    "content": "# Neural networks in plain words\n\nA neural network is a stack of layers. Each layer takes numbers in, multiplies them by weights, adds them up and passes the result through a simple function. Stacking many layers lets the network build complex features from simple ones — edges, then shapes, then objects.\n\nTraining uses **backpropagation**: measure the error, then nudge every weight a little in the direction that reduces it. Repeat over thousands of examples.\n\nLarge language models such as Gemini or GPT are very large neural networks trained to predict the next word; that simple objective, at huge scale, produces surprisingly capable assistants."
+   }
+  ]
+ },
+ {
+  "slug": "python-for-data",
+  "title": "Python for Data",
+  "category": "Programming",
+  "level": "beginner",
+  "summary": "The Python you need to explore data: variables, lists and dictionaries, then pandas for real tables.",
+  "lessons": [
+   {
+    "title": "Python essentials",
+    "minutes": 12,
+    "content": "# Python essentials\n\n```python\nname = \"Ada\"\nscores = [72, 88, 95]\nstudent = {\"name\": name, \"scores\": scores}\n\naverage = sum(scores) / len(scores)\nprint(f\"{name} averages {average:.1f}\")\n```\n\n- **Lists** keep items in order; **dictionaries** map keys to values.\n- `for` loops walk through a collection; `if` chooses a path.\n- Functions (`def`) package steps you reuse.\n\n**Exercise:** write a function `grade(score)` that returns \"A\" for 90+, \"B\" for 80+, otherwise \"C\"."
+   },
+   {
+    "title": "Tables with pandas",
+    "minutes": 15,
+    "content": "# Tables with pandas\n\n```python\nimport pandas as pd\n\ndf = pd.read_csv(\"grades.csv\")\ndf.head()                       # first rows\ndf[\"score\"].mean()              # average\ndf[df[\"score\"] >= 90]           # filter\ndf.groupby(\"course\")[\"score\"].mean()  # average per course\n```\n\nA **DataFrame** is a table: columns have names and types. Most analysis is a chain of *select → filter → group → aggregate*."
+   },
+   {
+    "title": "Your first chart",
+    "minutes": 10,
+    "content": "# Your first chart\n\n```python\nimport matplotlib.pyplot as plt\n\naverages = df.groupby(\"course\")[\"score\"].mean().sort_values()\naverages.plot(kind=\"barh\")\nplt.xlabel(\"Average score\")\nplt.tight_layout()\nplt.show()\n```\n\nGood charts answer one question. Sort the bars, label the axes, and remove anything that does not help the reader."
+   }
+  ]
+ },
+ {
+  "slug": "study-smarter",
+  "title": "Study Smarter",
+  "category": "Student Skills",
+  "level": "beginner",
+  "summary": "Evidence-based techniques to remember more in less time and arrive at exams prepared and calm.",
+  "lessons": [
+   {
+    "title": "Active recall",
+    "minutes": 7,
+    "content": "# Active recall\n\nRe-reading notes feels productive but builds little memory. **Testing yourself** does: close the book and write down everything you remember, then check.\n\n- Turn headings into questions.\n- Use flashcards — physical or an app — and say the answer *before* flipping.\n- Explain the topic aloud as if teaching a classmate."
+   },
+   {
+    "title": "Spaced repetition",
+    "minutes": 7,
+    "content": "# Spaced repetition\n\nWe forget quickly, but each review slows forgetting. Review new material after **1 day, 3 days, 1 week and 1 month**.\n\nA simple plan: every evening, 20 minutes on today's lectures and 10 minutes on older topics due for review. Small daily sessions beat one long night before the exam."
+   },
+   {
+    "title": "Exam week plan",
+    "minutes": 8,
+    "content": "# Exam week plan\n\n1. List every exam with its date and the topics it covers.\n2. Work backwards: give each topic at least two recall sessions.\n3. Do past papers under timed conditions.\n4. Sleep 7–8 hours — memory consolidates during sleep.\n5. On the day: arrive early, read every question first, start with the one you know best.\n\nCheck the campus bus timetable the night before so transport is one less worry."
+   }
+  ]
+ }
+]
